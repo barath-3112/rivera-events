@@ -16,7 +16,7 @@ spec:
   spec:
    containers:
    - name: rivera-events
-     image: yourdockerhubusername/rivera-events:latest
+     image: 23mis0502/rivera-events:latest
      ports:
      - containerPort: 80
 
